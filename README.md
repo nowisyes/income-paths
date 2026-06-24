@@ -1,5 +1,7 @@
 # income-paths
 
+🌐 **Español** · [English](README.en.md)
+
 Esta es una **skill portable** para encontrar vías de ingreso mediante un interrogatorio profundo. Es genérica: sirve para cualquier persona, no está personalizada.
 
 Te interroga a fondo (15–20 preguntas, una a una, estilo entrevista exigente y honesta) sobre tus habilidades, recursos y gustos reales, y te devuelve **3 vías de ingreso realistas** —de bajo riesgo, sin fantasías— con su roadmap de 90 días y la acción para empezar hoy.
@@ -38,3 +40,7 @@ Codex no tiene el sistema de skills de Claude Code, pero la skill funciona igual
 ## Si usas ChatGPT / Claude web / Gemini (sin agente con acceso a ficheros)
 
 Abre `prompt-portable.md`, copia todo el bloque y pégalo en el chat. No creará carpetas; al final te dará un resumen para que lo guardes tú.
+
+## Licencia
+
+MIT — ver [LICENSE](LICENSE).
